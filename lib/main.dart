@@ -24,7 +24,9 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Flutter Demo',
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: Colors.cyanAccent,
+        ).copyWith(primary: Colors.cyanAccent),
       ),
       home: const MyHomePage(title: 'Mini Calculator'),
     );
